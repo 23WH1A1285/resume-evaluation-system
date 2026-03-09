@@ -1,0 +1,15 @@
+
+> my-v0-project@0.1.0 dev /Users/ravijagannathmamidi/Downloads/resume-evaluation-system (1)
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.17.156:3000
+
+✓ Starting...
+✓ Ready in 1431ms
+○ Compiling / ...
+ GET / 200 in 9.2s (compile: 8.6s, render: 580ms)
+ GET / 200 in 544ms (compile: 32ms, render: 513ms)
+ GET / 200 in 448ms (compile: 32ms, render: 416ms)
+✓ Compiled in 567ms
